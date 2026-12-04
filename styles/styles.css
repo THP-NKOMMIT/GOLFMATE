@@ -67,11 +67,11 @@
   --skip-link-hidden-position: -4rem;
 
   /* Borders and corner styles */
-  --card-corner-radius: 0.5rem;
-  --circle-shape: 50%;
-  --thin-border-width: 0.0625rem;
-  --focus-outline-width: 0.1875rem;
-  --membership-card-border-width: 0.25rem;
+  --card-corner-radius: 8px;
+  --circle-shape: 21px;
+  --thin-border-width: 1px;
+  --focus-outline-width: 3px;
+  --membership-card-border-width: 4px;
 
   /* Content widths and column sizes */
   --page-content-width: 70rem;
